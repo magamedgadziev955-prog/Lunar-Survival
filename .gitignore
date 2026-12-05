@@ -1,0 +1,28 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Node (если позже добавите npm-пакеты)
+node_modules/
+npm-debug.log*
+
+# Netlify
+.netlify/
+
+# Секреты и ключи (никогда не выкладывайте их)
+.env
+.env.*
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
